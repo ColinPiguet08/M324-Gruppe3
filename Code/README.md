@@ -7,19 +7,6 @@ Das Projekt besteht aus genau zwei getrennten Microservices:
 
 Beide Services besitzen eine eigene SQLite-Datenbank. Der Albums-Service liest niemals direkt aus der Bands-Datenbank.
 
-## Wichtig: ZIP korrekt entpacken
-
-Entpacke den ZIP-Inhalt im Hauptordner eures Gruppenprojekts, also dort, wo der Ordner `Code` liegen soll. Wenn Windows fragt, ob der vorhandene Ordner `Code` ersetzt bzw. Dateien überschrieben werden sollen, bestätige das. Achte darauf, dass am Schluss diese Struktur besteht:
-
-```text
-M324-Gruppe3/
-└── Code/
-    ├── bands-service/
-    └── albums-service/
-```
-
-Es darf nicht versehentlich `Code/Code/bands-service` entstehen.
-
 ## Voraussetzungen
 
 - Node.js 20 oder neuer
