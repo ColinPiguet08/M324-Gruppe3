@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Musikplattform – Bands</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><h1>Musikplattform</h1><nav><a class="active" href="/">Bands</a><a href="http://localhost:3002">Alben</a></nav></header>
+<main>
+  <section class="panel">
+    <h2>Neue Band erfassen</h2>
+    <form id="band-form">
+      <label>Name<input name="name" required maxlength="120" placeholder="Ghost DX"></label>
+      <label>Genre<input name="genre" required maxlength="80" placeholder="Nu Metal"></label>
+      <label>Gründungsdatum<input name="foundingDate" type="date" required></label>
+      <label>Anzahl Bandmitglieder<input name="memberCount" type="number" min="1" step="1" required></label>
+      <label>Auflösungsdatum (optional)<input name="dissolutionDate" type="date"></label>
+      <button type="submit">Band speichern</button>
+      <p id="form-message" role="status"></p>
+    </form>
+  </section>
+  <section class="panel">
+    <div class="heading-row"><h2>Systemübersicht – Bands</h2><button id="reload" class="secondary">Aktualisieren</button></div>
+    <div id="bands-list" aria-live="polite">Lade Bands …</div>
+    <div class="pagination"><button id="previous" class="secondary">Zurück</button><span id="page-label"></span><button id="next" class="secondary">Weiter</button></div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body></html>

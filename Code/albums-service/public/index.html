@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Musikplattform – Alben</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header><h1>Musikplattform</h1><nav><a href="http://localhost:3001">Bands</a><a class="active" href="/">Alben</a></nav></header>
+<main>
+<section class="panel">
+<h2>Neues Album erfassen</h2>
+<form id="album-form">
+<label>Veröffentlichungsdatum<input name="releaseDate" type="date" required></label>
+<label>Titel<input name="title" required maxlength="160" placeholder="School Rocks"></label>
+<label>Band auswählen<select name="bandId" id="band-select" required><option value="">Bands werden geladen …</option></select></label>
+<label>Label<input name="label" required maxlength="120" placeholder="Zurich Musics AG"></label>
+<label>Verkaufspreis (CHF)<input name="price" type="number" min="0.01" step="0.01" required placeholder="19.90"></label>
+<button type="submit">Album speichern</button><p id="form-message" role="status"></p>
+</form>
+</section>
+<section class="panel">
+<div class="heading-row"><h2>Systemübersicht – Alben</h2><button id="reload" class="secondary">Aktualisieren</button></div>
+<div id="albums-list" aria-live="polite">Lade Alben …</div>
+<div class="pagination"><button id="previous" class="secondary">Zurück</button><span id="page-label"></span><button id="next" class="secondary">Weiter</button></div>
+</section>
+</main><script src="/app.js"></script>
+</body></html>
